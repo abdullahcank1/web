@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Cankı | Portfolio</title>
+    <style>
+        body {
+            background: #080808;
+            color: #d7ff3f;
+            font-family: Arial, sans-serif;
+            display: grid;
+            place-content: center;
+            text-align: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>ABDULLAH CANKI</h1>
+    <p>Visual Communication Designer</p>
+    <p>COMING SOON...</p>
+</body>
+</html>
